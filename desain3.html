@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding & Private Event Organizer - Rustic Garden Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cream': '#fafaf5',
+                        'warm-white': '#fdfaf6',
+                        'sage': '#8F9779',
+                        'sage-light': '#B2BCA5',
+                        'sage-dark': '#6B705C',
+                        'earth': '#A98467',
+                        'warm-gray': '#5D5C61',
+                        'soft-brown': '#D5C4A1',
+                        'terracotta': '#E07A5F',
+                        'sand': '#F0E6D2',
+                    },
+                    fontFamily: {
+                        serif: ['"Lora"', 'serif'],
+                        sans: ['"Nunito Sans"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80')",
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.05)',
+                        'glow': '0 0 20px rgba(143, 151, 121, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fafaf5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B2BCA5;
+            border-radius: 5px;
+            border: 2px solid #fafaf5;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8F9779;
+        }
+        .fade-up {
+            animation: fadeUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-cream text-warm-gray font-sans antialiased selection:bg-sage-light selection:text-white">
+
+    <!-- 1. HERO SECTION -->
+    <header class="relative h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed bg-no-repeat">
+        <div class="absolute inset-0 bg-white/10 backdrop-blur-[2px]"></div>
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto fade-up">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif text-white mb-6 drop-shadow-md italic">Crafting Unforgettable Moments</h1>
+            <p class="text-lg md:text-2xl text-white font-light mb-10 tracking-wide">Bespoke Weddings & Intimate Celebrations in Nature's Embrace.</p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="#portfolio" class="px-8 py-3 bg-white/90 backdrop-blur-sm text-sage-dark rounded-full hover:bg-white transition-all duration-300 font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1">View Our Portfolio</a>
+                <a href="#contact" class="px-8 py-3 bg-sage text-white rounded-full hover:bg-sage-dark transition-all duration-300 font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1">Book a Consultation</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. ABOUT US -->
+    <section id="about" class="py-24 px-6 bg-warm-white">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 relative p-4">
+                <div class="absolute inset-0 border-2 border-sage/20 rounded-t-[100px] rounded-b-[20px] transform rotate-2"></div>
+                <img src="https://images.unsplash.com/photo-1522673607200-1645062cd342?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Founder Portrait" class="relative z-10 w-full h-auto object-cover rounded-t-[100px] rounded-b-[20px] shadow-soft hover:shadow-glow transition duration-500 transform -rotate-2 hover:rotate-0">
+            </div>
+            <div class="order-1 md:order-2 text-center md:text-left">
+                <span class="text-sage font-serif italic text-xl mb-2 block">Our Philosophy</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-warm-gray mb-6">Artistry in Every Detail</h2>
+                <div class="w-20 h-1 bg-sage/30 rounded-full mx-auto md:mx-0 mb-8"></div>
+                <p class="text-lg leading-relaxed text-gray-600 mb-6 font-light">
+                    For over a decade, we have been weaving dreams into reality. We believe that a wedding is more than just an event; it is a profound celebration of love, told through textures, light, and emotion.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-600 font-light">
+                    Our commitment to perfection ensures that every napkin fold, every floral arrangement, and every note of music resonates with your personal story. We don't just plan events; we orchestrate memories that linger for a lifetime.
+                </p>
+                <div class="mt-8 flex items-center justify-center md:justify-start gap-4">
+                    <div class="h-px w-8 bg-sage"></div>
+                    <div class="font-serif italic text-xl text-sage-dark">Eleanor Vance, Founder</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. OUR SERVICES -->
+    <section id="services" class="py-24 bg-cream relative overflow-hidden">
+        <!-- Decor elements -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-sage/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-terracotta/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-sage font-serif italic text-lg">Curated Experiences</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-warm-gray mt-2">Tailored specifically for you</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-10 rounded-2xl shadow-soft hover:shadow-lg transition-all duration-300 text-center group border border-transparent hover:border-sage/20">
+                    <div class="w-16 h-16 bg-sand/30 rounded-full flex items-center justify-center mx-auto mb-6 text-sage-dark group-hover:bg-sage group-hover:text-white transition-colors duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-4 text-warm-gray">Wedding Planning</h3>
+                    <p class="text-gray-500 leading-relaxed font-light">Full-service planning from conceptualization to the final toast. We handle logistics so you can cherish every moment.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-10 rounded-2xl shadow-soft hover:shadow-lg transition-all duration-300 text-center group border border-transparent hover:border-sage/20 transform md:-translate-y-4">
+                    <div class="w-16 h-16 bg-sand/30 rounded-full flex items-center justify-center mx-auto mb-6 text-sage-dark group-hover:bg-sage group-hover:text-white transition-colors duration-300">
+                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-4 text-warm-gray">Wedding Decoration</h3>
+                    <p class="text-gray-500 leading-relaxed font-light">Breathtaking floral designs, lighting, and tablescapes designed to reflect your style and elegance.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-10 rounded-2xl shadow-soft hover:shadow-lg transition-all duration-300 text-center group border border-transparent hover:border-sage/20">
+                    <div class="w-16 h-16 bg-sand/30 rounded-full flex items-center justify-center mx-auto mb-6 text-sage-dark group-hover:bg-sage group-hover:text-white transition-colors duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-4 text-warm-gray">Intimate Celebrations</h3>
+                    <p class="text-gray-500 leading-relaxed font-light">Engagement parties, proposals, and private dinners crafted with intimacy and exquisite detail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WEDDING PACKAGES PREVIEW -->
+    <section id="packages" class="py-24 bg-sand/20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif text-warm-gray mb-4">Wedding Packages</h2>
+                <div class="w-16 h-1 bg-sage/40 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Silver -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border-t-8 border-gray-200">
+                    <h3 class="text-2xl font-serif mb-2 text-center text-warm-gray">Silver Collection</h3>
+                    <p class="text-center text-sm text-sage uppercase tracking-wider mb-6 font-semibold">Essential Coordination</p>
+                    <ul class="space-y-4 mb-8 text-gray-500 font-light text-sm">
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Month-of Coordination</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Vendor Management</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Timeline Creation</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Rehearsal Supervision</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <p class="text-lg font-serif mb-6 text-warm-gray">Starting at $2,500</p>
+                        <a href="#contact" class="inline-block px-6 py-2 border border-sage text-sage rounded-full hover:bg-sage hover:text-white transition-colors duration-300">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Gold -->
+                <div class="bg-white p-10 rounded-xl shadow-xl transform md:-translate-y-4 border-t-8 border-sage z-10 relative">
+                     <span class="absolute top-0 right-0 bg-sage text-white text-xs font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider">Popular</span>
+                    <h3 class="text-3xl font-serif mb-2 text-center text-warm-gray">Gold Collection</h3>
+                    <p class="text-center text-sm text-sage uppercase tracking-wider mb-6 font-semibold">Partial Planning</p>
+                    <ul class="space-y-4 mb-8 text-gray-600 font-light text-sm">
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-terracotta"></span> Vendor Selection & Booking</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-terracotta"></span> Design Concept & Styling</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-terracotta"></span> Budget Management</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-terracotta"></span> Full Day-of Coordination</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-terracotta"></span> Guest List Management</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <p class="text-xl font-serif mb-6 text-warm-gray">Starting at $5,000</p>
+                        <a href="#contact" class="inline-block px-8 py-3 bg-sage text-white rounded-full hover:bg-sage-dark hover:shadow-lg transition-all duration-300 font-semibold">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Platinum -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 border-t-8 border-gray-200">
+                    <h3 class="text-2xl font-serif mb-2 text-center text-warm-gray">Platinum Collection</h3>
+                    <p class="text-center text-sm text-sage uppercase tracking-wider mb-6 font-semibold">Full Service Luxury</p>
+                    <ul class="space-y-4 mb-8 text-gray-500 font-light text-sm">
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Complete Event Design</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Unlimited Consultations</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Destination Management</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> RSVP Tracking</li>
+                        <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-sage"></span> Post-Wedding brunch</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <p class="text-lg font-serif mb-6 text-warm-gray">Custom Pricing</p>
+                        <a href="#contact" class="inline-block px-6 py-2 border border-sage text-sage rounded-full hover:bg-sage hover:text-white transition-colors duration-300">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PORTFOLIO / GALLERY SECTION -->
+    <section id="portfolio" class="py-24 bg-warm-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-serif text-warm-gray mb-4">Our Beautiful Moments</h2>
+                    <p class="text-gray-500 font-light">Love stories we've had the honor to tell.</p>
+                </div>
+                <a href="#" class="hidden md:inline-block text-sage hover:text-sage-dark transition-colors font-semibold border-b-2 border-sage/30 hover:border-sage pb-1">View Full Gallery</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                 <!-- Main Large Image -->
+                <div class="md:col-span-2 md:row-span-2 overflow-hidden rounded-2xl shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1511285560982-1356c11d4606?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Wedding Couple" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                </div>
+                <!-- Small Image 1 -->
+                <div class="overflow-hidden rounded-2xl shadow-md group h-64 md:h-auto">
+                    <img src="https://images.unsplash.com/photo-1519225448526-0a09987c880a?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Decor Detail" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                </div>
+                <!-- Small Image 2 -->
+                <div class="overflow-hidden rounded-2xl shadow-md group h-64 md:h-auto">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Bride Smile" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                </div>
+                <!-- Wide Image 3 -->
+                <div class="md:col-span-3 overflow-hidden rounded-2xl shadow-md group h-64 md:h-96">
+                    <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?ixlib=rb-1.2.1&auto=format&fit=crop&w=1400&q=80" alt="Wedding Table Setting" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                </div>
+            </div>
+
+             <div class="text-center mt-8 md:hidden">
+                <a href="#" class="inline-block text-sage hover:text-sage-dark transition-colors font-semibold border-b-2 border-sage/30 hover:border-sage pb-1">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. OUR PROCESS -->
+    <section class="py-24 bg-cream border-t border-sage/10">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-serif text-warm-gray mb-16">How We Bring Your Vision to Life</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <!-- Step 1 -->
+                <div class="relative group">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-soft flex items-center justify-center mx-auto mb-4 text-xl font-serif text-sage group-hover:bg-sage group-hover:text-white transition-all">1</div>
+                    <h4 class="text-lg font-bold text-warm-gray mb-2">Consultation</h4>
+                    <p class="text-sm text-gray-500 font-light">Understanding your green dreams.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="relative group">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-soft flex items-center justify-center mx-auto mb-4 text-xl font-serif text-sage group-hover:bg-sage group-hover:text-white transition-all">2</div>
+                    <h4 class="text-lg font-bold text-warm-gray mb-2">Concept</h4>
+                    <p class="text-sm text-gray-500 font-light">Natural moodboards.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="relative group">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-soft flex items-center justify-center mx-auto mb-4 text-xl font-serif text-sage group-hover:bg-sage group-hover:text-white transition-all">3</div>
+                    <h4 class="text-lg font-bold text-warm-gray mb-2">Design</h4>
+                    <p class="text-sm text-gray-500 font-light">Sourcing organic decor.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="relative group">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-soft flex items-center justify-center mx-auto mb-4 text-xl font-serif text-sage group-hover:bg-sage group-hover:text-white transition-all">4</div>
+                    <h4 class="text-lg font-bold text-warm-gray mb-2">Execution</h4>
+                    <p class="text-sm text-gray-500 font-light">Smooth day-of flow.</p>
+                </div>
+                <!-- Step 5 -->
+                <div class="relative col-span-2 md:col-span-1 group">
+                    <div class="w-12 h-12 bg-white rounded-full shadow-soft flex items-center justify-center mx-auto mb-4 text-xl font-serif text-sage group-hover:bg-sage group-hover:text-white transition-all">5</div>
+                    <h4 class="text-lg font-bold text-warm-gray mb-2">Celebration</h4>
+                    <p class="text-sm text-gray-500 font-light">The final masterpiece.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FEATURED IN -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-4 mb-8 opacity-50">
+                <div class="h-px bg-sage w-12"></div>
+                <p class="uppercase tracking-widest text-xs text-sage font-bold">Featured In</p>
+                <div class="h-px bg-sage w-12"></div>
+            </div>
+
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- Logo Placeholders using Text -->
+                <span class="font-serif text-2xl md:text-3xl font-bold text-gray-400">VOGUE</span>
+                <span class="font-serif text-2xl md:text-3xl font-bold text-gray-400">Brides</span>
+                <span class="font-serif text-2xl md:text-3xl font-bold text-gray-400">The Knot</span>
+                <span class="font-serif text-2xl md:text-3xl font-bold text-gray-400">Martha Stewart</span>
+                <span class="font-serif text-2xl md:text-3xl font-bold text-gray-400">Style Me Pretty</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. INSTAGRAM WEDDING FEED -->
+    <section class="py-24 bg-warm-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+             <div class="mb-12">
+                <h2 class="text-3xl md:text-4xl font-serif text-warm-gray mb-2">Follow Our Wedding Stories</h2>
+                <a href="#" class="text-sage hover:text-sage-dark transition-colors text-lg font-serif italic">@PrestigeEvents</a>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://images.unsplash.com/photo-1546193430-c2d207739ed7?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="w-full h-64 object-cover rounded-xl shadow-sm hover:shadow-lg transition cursor-pointer hover:-translate-y-1">
+                <img src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="w-full h-64 object-cover rounded-xl shadow-sm hover:shadow-lg transition cursor-pointer hover:-translate-y-1">
+                <img src="https://images.unsplash.com/photo-1606138656754-5a212351f045?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="w-full h-64 object-cover rounded-xl shadow-sm hover:shadow-lg transition cursor-pointer hover:-translate-y-1">
+                <img src="https://images.unsplash.com/photo-1510076857177-7470076d4098?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" class="w-full h-64 object-cover rounded-xl shadow-sm hover:shadow-lg transition cursor-pointer hover:-translate-y-1">
+            </div>
+            <div class="mt-10">
+                <a href="#" class="px-8 py-3 bg-white border-2 border-sage text-sage rounded-full font-semibold hover:bg-sage hover:text-white transition-all shadow-sm">Follow on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. TESTIMONIALS -->
+    <section class="py-24 bg-cream relative">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-serif text-warm-gray mb-16">Kind Words from Our Couples</h2>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Review 1 -->
+                <div class="bg-white p-10 rounded-2xl shadow-soft border-t-4 border-sage relative">
+                    <span class="absolute -top-6 left-1/2 -translate-x-1/2 bg-sage text-white w-12 h-12 flex items-center justify-center rounded-full text-2xl font-serif">"</span>
+                    <p class="text-lg font-light text-gray-600 mb-6 mt-4">
+                        The most magical day of our lives. The team took our vague garden ideas and turned them into a breathtaking reality. Every guest was in awe.
+                    </p>
+                    <div class="font-serif italic text-sage-dark font-bold text-lg">— Sarah & James, 2024</div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-10 rounded-2xl shadow-soft border-t-4 border-sage relative">
+                    <span class="absolute -top-6 left-1/2 -translate-x-1/2 bg-sage text-white w-12 h-12 flex items-center justify-center rounded-full text-2xl font-serif">"</span>
+                    <p class="text-lg font-light text-gray-600 mb-6 mt-4">
+                        Professional, calm, and incredibly talented. They allowed us to actually enjoy our wedding day without a single worry. Truly priceless.
+                    </p>
+                    <div class="font-serif italic text-sage-dark font-bold text-lg">— Michael & Emily, 2025</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ SECTION -->
+    <section class="py-24 bg-warm-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif text-warm-gray mb-4">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-white rounded-xl shadow-sm p-6 [&_summary::-webkit-details-marker]:hidden cursor-pointer border border-transparent hover:border-sage/30 transition-all">
+                    <summary class="flex justify-between items-center font-bold text-gray-700">
+                        How far in advance should we book?
+                        <span class="bg-sage/10 text-sage rounded-full p-1 transition group-open:rotate-180">
+                            <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-500 font-light mt-4 leading-relaxed">
+                        To ensure availability and ample time for meticulous planning, we recommend booking our services 12-18 months in advance, especially for peak wedding season dates.
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl shadow-sm p-6 [&_summary::-webkit-details-marker]:hidden cursor-pointer border border-transparent hover:border-sage/30 transition-all">
+                    <summary class="flex justify-between items-center font-bold text-gray-700">
+                        Do you handle destination weddings?
+                         <span class="bg-sage/10 text-sage rounded-full p-1 transition group-open:rotate-180">
+                            <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </summary>
+                     <p class="text-gray-500 font-light mt-4 leading-relaxed">
+                        Absolutely. We specialize in curating exquisite celebrations worldwide. From logistics and travel arrangements to local vendor sourcing, we manage every detail.
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl shadow-sm p-6 [&_summary::-webkit-details-marker]:hidden cursor-pointer border border-transparent hover:border-sage/30 transition-all">
+                    <summary class="flex justify-between items-center font-bold text-gray-700">
+                        Can we customize packages?
+                         <span class="bg-sage/10 text-sage rounded-full p-1 transition group-open:rotate-180">
+                            <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-500 font-light mt-4 leading-relaxed">
+                        Yes, we believe every wedding is unique. While our packages serve as a foundation, we are happy to tailor our services to align perfectly with your specific needs and vision.
+                    </p>
+                </details>
+
+                 <details class="group bg-white rounded-xl shadow-sm p-6 [&_summary::-webkit-details-marker]:hidden cursor-pointer border border-transparent hover:border-sage/30 transition-all">
+                    <summary class="flex justify-between items-center font-bold text-gray-700">
+                        What is the payment structure?
+                         <span class="bg-sage/10 text-sage rounded-full p-1 transition group-open:rotate-180">
+                            <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-500 font-light mt-4 leading-relaxed">
+                        We typically require a retainer fee upon contract signing to secure your date. The remaining balance is then divided into scheduled payments, with the final payment due prior to the event day.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CONTACT & CONSULTATION FORM -->
+    <section id="contact" class="py-24 bg-sage text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-white/80 uppercase tracking-widest text-sm font-semibold">Get in Touch</span>
+                <h2 class="text-4xl md:text-5xl font-serif mt-4 text-white">Let’s Plan Your Special Day</h2>
+                <div class="w-16 h-1 bg-white/50 mx-auto mt-8 rounded-full"></div>
+            </div>
+
+            <form class="space-y-8 bg-white p-10 md:p-14 rounded-3xl shadow-2xl text-warm-gray">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-sage mb-2 font-bold">Full Name</label>
+                        <input type="text" class="w-full bg-cream border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-sage focus:ring-1 focus:ring-sage transition-all" placeholder="Your Name">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-sage mb-2 font-bold">Email Address</label>
+                        <input type="email" class="w-full bg-cream border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-sage focus:ring-1 focus:ring-sage transition-all" placeholder="hello@example.com">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-sage mb-2 font-bold">Event Date</label>
+                        <input type="date" class="w-full bg-cream border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-sage focus:ring-1 focus:ring-sage transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-sage mb-2 font-bold">Event Location</label>
+                        <input type="text" class="w-full bg-cream border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-sage focus:ring-1 focus:ring-sage transition-all" placeholder="City or Venue">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-sage mb-2 font-bold">Estimated Budget</label>
+                    <select class="w-full bg-cream border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-sage focus:ring-1 focus:ring-sage transition-all cursor-pointer text-gray-600">
+                        <option>$30,000 - $50,000</option>
+                        <option>$50,000 - $80,000</option>
+                        <option>$80,000 - $120,000</option>
+                        <option>$120,000+</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-sage mb-2 font-bold">Your Message</label>
+                    <textarea rows="4" class="w-full bg-cream border border-gray-200 rounded-lg py-3 px-4 focus:outline-none focus:border-sage focus:ring-1 focus:ring-sage transition-all" placeholder="Tell us about your vision..."></textarea>
+                </div>
+
+                <div class="text-center pt-6">
+                    <button type="submit" class="px-12 py-4 bg-sage text-white uppercase tracking-widest hover:bg-sage-dark transition-all duration-300 font-bold rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1">Send Inquiry</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 12. FOOTER -->
+    <footer class="bg-warm-white py-20 border-t border-gray-200 text-center text-warm-gray">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl font-serif text-sage-dark mb-10">Prestige Events.</h3>
+
+            <div class="flex justify-center gap-8 mb-10 text-sm font-semibold tracking-wide">
+                <a href="#about" class="hover:text-sage transition-colors">About</a>
+                <a href="#services" class="hover:text-sage transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-sage transition-colors">Portfolio</a>
+                <a href="#contact" class="hover:text-sage transition-colors">Contact</a>
+            </div>
+
+            <div class="flex justify-center gap-6 mb-10">
+                <!-- Social Placeholders -->
+                <a href="#" class="w-10 h-10 bg-white shadow-soft rounded-full flex items-center justify-center hover:bg-sage hover:text-white transition-all text-gray-400">FB</a>
+                <a href="#" class="w-10 h-10 bg-white shadow-soft rounded-full flex items-center justify-center hover:bg-sage hover:text-white transition-all text-gray-400">IG</a>
+                <a href="#" class="w-10 h-10 bg-white shadow-soft rounded-full flex items-center justify-center hover:bg-sage hover:text-white transition-all text-gray-400">PI</a>
+            </div>
+
+            <div class="text-xs text-gray-500">
+                <p class="mb-2">New York &bull; Paris &bull; Tuscany</p>
+                <p>&copy; 2026 Prestige Events. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
