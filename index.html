@@ -1,364 +1,582 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wedding & Private Event Organizer Website Collection</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
     <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'brand-gold': '#D4AF37',
-                        'brand-black': '#1a1a1a',
-                        'brand-gray': '#f4f4f4',
-                        'brand-dark-gray': '#333333',
-                    },
-                    fontFamily: {
-                        serif: ['"Cormorant Garamond"', 'serif'],
-                        sans: ['"Montserrat"', 'sans-serif'],
-                        display: ['"Playfair Display"', 'serif'],
-                    },
-                    backgroundImage: {
-                        'hero-pattern': "linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80')",
-                    }
-                }
-            }
-        }
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-gold': '#D4AF37',
+              'brand-black': '#1a1a1a',
+              'brand-gray': '#f4f4f4',
+              'brand-dark-gray': '#333333',
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'serif'],
+              sans: ['"Montserrat"', 'sans-serif'],
+              display: ['"Playfair Display"', 'serif'],
+            },
+            backgroundImage: {
+              'hero-pattern':
+                "linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80')",
+            },
+          },
+        },
+      }
     </script>
     <style>
-        .fade-in { animation: fadeIn 1s ease-out; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
-        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+      .fade-in {
+        animation: fadeIn 1s ease-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .hover-lift {
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+      .hover-lift:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
     </style>
-</head>
-<body class="bg-white text-brand-dark-gray font-sans antialiased">
-
+  </head>
+  <body class="bg-white text-brand-dark-gray font-sans antialiased">
     <!-- 1. HERO SECTION -->
-    <header class="relative min-h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed text-white text-center px-6">
-        <div class="absolute inset-0 bg-black/40"></div>
-        <div class="relative z-10 max-w-5xl mx-auto fade-in">
-            <h1 class="text-5xl md:text-7xl lg:text-8xl font-display mb-6 leading-tight drop-shadow-xl">The Ultimate Wedding<br><span class="italic text-brand-gold">Website Collection</span></h1>
-            <p class="text-xl md:text-2xl font-light mb-10 max-w-3xl mx-auto opacity-90">Five beautifully crafted design styles for modern wedding and private event organizers. Elevate your brand with a digital presence that feels as special as the events you plan.</p>
-            <div class="flex flex-col sm:flex-row gap-6 justify-center mb-20">
-                <a href="#collection" class="px-8 py-4 bg-brand-gold text-white font-medium uppercase tracking-widest hover:bg-white hover:text-brand-gold transition-all duration-300 shadow-lg">Explore the Collection</a>
-                <a href="#demos" class="px-8 py-4 bg-transparent border border-white text-white font-medium uppercase tracking-widest hover:bg-white hover:text-brand-black transition-all duration-300">View Live Demos</a>
-            </div>
-
-            <!-- Mockup Placeholder -->
-            <div class="relative max-w-4xl mx-auto -mb-64 hidden md:block hover-lift">
-                <div class="bg-gray-800 rounded-t-xl p-2 shadow-2xl border border-gray-700">
-                    <div class="flex gap-2 mb-2 px-2">
-                        <div class="w-3 h-3 bg-red-500 rounded-full"></div>
-                        <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
-                        <div class="w-3 h-3 bg-green-500 rounded-full"></div>
-                    </div>
-                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Website Mockup" class="w-full h-auto rounded-t-lg opacity-90 hover:opacity-100 transition duration-500">
-                </div>
-            </div>
+    <header
+      class="relative min-h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed text-white text-center px-6"
+    >
+      <div class="absolute inset-0 bg-black/40"></div>
+      <div class="relative z-10 max-w-5xl mx-auto fade-in">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-display mb-6 leading-tight drop-shadow-xl">
+          The Ultimate Wedding<br /><span class="italic text-brand-gold">Website Collection</span>
+        </h1>
+        <p class="text-xl md:text-2xl font-light mb-10 max-w-3xl mx-auto opacity-90">
+          Five beautifully crafted design styles for modern wedding and private event organizers.
+          Elevate your brand with a digital presence that feels as special as the events you plan.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-6 justify-center mb-20">
+          <a
+            href="#collection"
+            class="px-8 py-4 bg-brand-gold text-white font-medium uppercase tracking-widest hover:bg-white hover:text-brand-gold transition-all duration-300 shadow-lg"
+            >Explore the Collection</a
+          >
+          <a
+            href="#demos"
+            class="px-8 py-4 bg-transparent border border-white text-white font-medium uppercase tracking-widest hover:bg-white hover:text-brand-black transition-all duration-300"
+            >View Live Demos</a
+          >
         </div>
+
+        <!-- Mockup Placeholder -->
+        <div class="relative max-w-4xl mx-auto -mb-64 hidden md:block hover-lift">
+          <img
+            src="./images/ChatGPT Image Feb 13, 2026, 06_03_27 AM.png"
+            alt="Website Mockup"
+            class="w-full h-auto rounded-t-lg opacity-90 hover:opacity-100 transition duration-500"
+          />
+        </div>
+      </div>
     </header>
 
     <!-- 2. VALUE PROPOSITION -->
     <section class="py-32 bg-brand-gray pt-72 md:pt-80">
-        <div class="max-w-7xl mx-auto px-6 text-center">
-            <span class="text-brand-gold text-sm font-bold uppercase tracking-widest mb-4 block">Premium Templates</span>
-            <h2 class="text-4xl md:text-5xl font-display text-brand-black mb-6">Designed to Capture Love Stories Beautifully</h2>
-            <p class="text-lg text-gray-600 max-w-3xl mx-auto mb-20 leading-relaxed font-light">
-                Our templates are not just websites; they are emotional experiences. Built with conversion science and aesthetic perfection, they help you build trust, showcase your portfolio, and book more clients effortlessly.
-            </p>
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <span class="text-brand-gold text-sm font-bold uppercase tracking-widest mb-4 block"
+          >Premium Templates</span
+        >
+        <h2 class="text-4xl md:text-5xl font-display text-brand-black mb-6">
+          Designed to Capture Love Stories Beautifully
+        </h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto mb-20 leading-relaxed font-light">
+          Our templates are not just websites; they are emotional experiences. Built with conversion
+          science and aesthetic perfection, they help you build trust, showcase your portfolio, and
+          book more clients effortlessly.
+        </p>
 
-            <div class="grid md:grid-cols-4 gap-8">
-                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-4xl mb-4">✨</div>
-                    <h3 class="font-serif text-xl mb-2 text-brand-black">Emotional Design</h3>
-                    <p class="text-sm text-gray-500">Layouts that evoke feeling and connection.</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-4xl mb-4">💎</div>
-                    <h3 class="font-serif text-xl mb-2 text-brand-black">Premium Quality</h3>
-                    <p class="text-sm text-gray-500">Typography and spacing focused on luxury.</p>
-                </div>
-                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-4xl mb-4">📱</div>
-                    <h3 class="font-serif text-xl mb-2 text-brand-black">Mobile First</h3>
-                    <p class="text-sm text-gray-500">Perfectly responsive on all devices.</p>
-                </div>
-                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="text-4xl mb-4">🚀</div>
-                    <h3 class="font-serif text-xl mb-2 text-brand-black">Fast Performance</h3>
-                    <p class="text-sm text-gray-500">Built for speed and SEO optimization.</p>
-                </div>
-            </div>
+        <div class="grid md:grid-cols-4 gap-8">
+          <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-4xl mb-4">✨</div>
+            <h3 class="font-serif text-xl mb-2 text-brand-black">Emotional Design</h3>
+            <p class="text-sm text-gray-500">Layouts that evoke feeling and connection.</p>
+          </div>
+          <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-4xl mb-4">💎</div>
+            <h3 class="font-serif text-xl mb-2 text-brand-black">Premium Quality</h3>
+            <p class="text-sm text-gray-500">Typography and spacing focused on luxury.</p>
+          </div>
+          <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-4xl mb-4">📱</div>
+            <h3 class="font-serif text-xl mb-2 text-brand-black">Mobile First</h3>
+            <p class="text-sm text-gray-500">Perfectly responsive on all devices.</p>
+          </div>
+          <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="text-4xl mb-4">🚀</div>
+            <h3 class="font-serif text-xl mb-2 text-brand-black">Fast Performance</h3>
+            <p class="text-sm text-gray-500">Built for speed and SEO optimization.</p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- 3. DESIGN COLLECTION SHOWCASE -->
     <section id="collection" class="py-32 bg-white">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center mb-24">
-                <h2 class="text-5xl md:text-6xl font-display text-brand-black mb-6">Choose Your Wedding Style</h2>
-                <div class="w-24 h-1 bg-brand-gold mx-auto"></div>
-            </div>
-
-            <div class="space-y-32">
-                <!-- Template 1: Elegant Classic -->
-                <div class="group grid md:grid-cols-2 gap-12 items-center">
-                    <div class="relative overflow-hidden rounded-xl shadow-2xl hover-lift">
-                        <div class="absolute inset-0 bg-brand-gold/10 group-hover:bg-transparent transition duration-500 z-10"></div>
-                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Elegant Classic Preview" class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000">
-                    </div>
-                    <div>
-                        <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 1</span>
-                        <h3 class="text-4xl font-display text-brand-black mb-6">Elegant Classic</h3>
-                        <p class="text-gray-600 mb-8 leading-relaxed font-light">Timeless sophistication with warm ivory tones and subtle gold accents. Perfect for traditional, high-end wedding planning brands that value heritage and grace.</p>
-                        <div class="flex flex-wrap gap-2 mb-10">
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Ivory</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Gold</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Serif</span>
-                        </div>
-                        <a href="desain1.html" class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors">View Live Demo</a>
-                    </div>
-                </div>
-
-                <!-- Template 2: Luxury Black & Gold -->
-                <div class="group grid md:grid-cols-2 gap-12 items-center">
-                    <div class="md:order-2 relative overflow-hidden rounded-xl shadow-2xl hover-lift">
-                         <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500 z-10"></div>
-                        <img src="https://images.unsplash.com/photo-1511285560982-1356c11d4606?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Luxury Dark Preview" class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000 grayscale group-hover:grayscale-0">
-                    </div>
-                    <div class="md:order-1 text-right">
-                        <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 2</span>
-                        <h3 class="text-4xl font-display text-brand-black mb-6">Luxury Black & Gold</h3>
-                        <p class="text-gray-600 mb-8 leading-relaxed font-light">A dramatic, cinematic aesthetic designed for evening events and exclusive balls. High contrast, sharp typography, and an aura of mystery.</p>
-                        <div class="flex flex-wrap gap-2 mb-10 justify-end">
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Dark Mode</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Premium</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Exclusive</span>
-                        </div>
-                        <a href="desain2.html" class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors">View Live Demo</a>
-                    </div>
-                </div>
-
-                <!-- Template 3: Garden Rustic -->
-                <div class="group grid md:grid-cols-2 gap-12 items-center">
-                    <div class="relative overflow-hidden rounded-xl shadow-2xl hover-lift">
-                        <div class="absolute inset-0 bg-green-900/10 group-hover:bg-transparent transition duration-500 z-10"></div>
-                        <img src="https://images.unsplash.com/photo-1522673607200-1645062cd342?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Rustic Garden Preview" class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000">
-                    </div>
-                    <div>
-                        <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 3</span>
-                        <h3 class="text-4xl font-display text-brand-black mb-6">Garden Rustic</h3>
-                        <p class="text-gray-600 mb-8 leading-relaxed font-light">Earthy tones, sage greens, and rounded organic shapes. Ideal for outdoor weddings, bohemian styles, and nature-loving couples.</p>
-                        <div class="flex flex-wrap gap-2 mb-10">
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Sage Green</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Organic</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Warm</span>
-                        </div>
-                        <a href="desain3.html" class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors">View Live Demo</a>
-                    </div>
-                </div>
-
-                <!-- Template 4: Modern Minimal -->
-                <div class="group grid md:grid-cols-2 gap-12 items-center">
-                    <div class="md:order-2 relative overflow-hidden rounded-xl shadow-2xl hover-lift">
-                         <div class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition duration-500 z-10"></div>
-                        <img src="https://images.unsplash.com/photo-1606138656754-5a212351f045?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Modern Minimal Preview" class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000 grayscale">
-                    </div>
-                    <div class="md:order-1 text-right">
-                        <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 4</span>
-                        <h3 class="text-4xl font-display text-brand-black mb-6">Modern Minimal</h3>
-                        <p class="text-gray-600 mb-8 leading-relaxed font-light">Clean editorial lines, stark black and white contrast, and generous whitespace. A sophisticated choice for the contemporary urban planner.</p>
-                        <div class="flex flex-wrap gap-2 mb-10 justify-end">
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Editorial</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Clean</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Monochrome</span>
-                        </div>
-                        <a href="desain4.html" class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors">View Live Demo</a>
-                    </div>
-                </div>
-
-                <!-- Template 5: Romantic Pastel -->
-                <div class="group grid md:grid-cols-2 gap-12 items-center">
-                    <div class="relative overflow-hidden rounded-xl shadow-2xl hover-lift">
-                        <div class="absolute inset-0 bg-pink-100/20 group-hover:bg-transparent transition duration-500 z-10"></div>
-                        <img src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Romantic Pastel Preview" class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000">
-                    </div>
-                    <div>
-                        <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 5</span>
-                        <h3 class="text-4xl font-display text-brand-black mb-6">Blush Romantic Pastel</h3>
-                        <p class="text-gray-600 mb-8 leading-relaxed font-light">Soft, dreamy, and feminine. Blush pinks, warm gentle gradients, and floral inspirations create a fairytale atmosphere for romantic events.</p>
-                        <div class="flex flex-wrap gap-2 mb-10">
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Blush</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Feminine</span>
-                            <span class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full">Soft</span>
-                        </div>
-                        <a href="desain5.html" class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors">View Live Demo</a>
-                    </div>
-                </div>
-
-            </div>
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-24">
+          <h2 class="text-5xl md:text-6xl font-display text-brand-black mb-6">
+            Choose Your Wedding Style
+          </h2>
+          <div class="w-24 h-1 bg-brand-gold mx-auto"></div>
         </div>
+
+        <div class="space-y-32">
+          <!-- Template 1: Elegant Classic -->
+          <div class="group grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl hover-lift">
+              <div
+                class="absolute inset-0 bg-brand-gold/10 group-hover:bg-transparent transition duration-500 z-10"
+              ></div>
+              <img
+                src="./images/web1-half.png"
+                alt="Elegant Classic Preview"
+                class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000"
+              />
+            </div>
+            <div>
+              <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 1</span>
+              <h3 class="text-4xl font-display text-brand-black mb-6">Elegant Classic</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed font-light">
+                Timeless sophistication with warm ivory tones and subtle gold accents. Perfect for
+                traditional, high-end wedding planning brands that value heritage and grace.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-10">
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Ivory</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Gold</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Serif</span
+                >
+              </div>
+              <a
+                href="desain1.html"
+                class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors"
+                >View Live Demo</a
+              >
+            </div>
+          </div>
+
+          <!-- Template 2: Luxury Black & Gold -->
+          <div class="group grid md:grid-cols-2 gap-12 items-center">
+            <div class="md:order-2 relative overflow-hidden rounded-xl shadow-2xl hover-lift">
+              <div
+                class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-500 z-10"
+              ></div>
+              <img
+                src="./images/web2-half.png"
+                alt="Luxury Dark Preview"
+                class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000 grayscale group-hover:grayscale-0"
+              />
+            </div>
+            <div class="md:order-1 text-right">
+              <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 2</span>
+              <h3 class="text-4xl font-display text-brand-black mb-6">Luxury Black & Gold</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed font-light">
+                A dramatic, cinematic aesthetic designed for evening events and exclusive balls.
+                High contrast, sharp typography, and an aura of mystery.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-10 justify-end">
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Dark Mode</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Premium</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Exclusive</span
+                >
+              </div>
+              <a
+                href="desain2.html"
+                class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors"
+                >View Live Demo</a
+              >
+            </div>
+          </div>
+
+          <!-- Template 3: Garden Rustic -->
+          <div class="group grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl hover-lift">
+              <div
+                class="absolute inset-0 bg-green-900/10 group-hover:bg-transparent transition duration-500 z-10"
+              ></div>
+              <img
+                src="./images/web3-half.png"
+                alt="Rustic Garden Preview"
+                class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000"
+              />
+            </div>
+            <div>
+              <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 3</span>
+              <h3 class="text-4xl font-display text-brand-black mb-6">Garden Rustic</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed font-light">
+                Earthy tones, sage greens, and rounded organic shapes. Ideal for outdoor weddings,
+                bohemian styles, and nature-loving couples.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-10">
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Sage Green</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Organic</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Warm</span
+                >
+              </div>
+              <a
+                href="desain3.html"
+                class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors"
+                >View Live Demo</a
+              >
+            </div>
+          </div>
+
+          <!-- Template 4: Modern Minimal -->
+          <div class="group grid md:grid-cols-2 gap-12 items-center">
+            <div class="md:order-2 relative overflow-hidden rounded-xl shadow-2xl hover-lift">
+              <div
+                class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition duration-500 z-10"
+              ></div>
+              <img
+                src="./images/web4-half.png"
+                alt="Modern Minimal Preview"
+                class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000 grayscale"
+              />
+            </div>
+            <div class="md:order-1 text-right">
+              <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 4</span>
+              <h3 class="text-4xl font-display text-brand-black mb-6">Modern Minimal</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed font-light">
+                Clean editorial lines, stark black and white contrast, and generous whitespace. A
+                sophisticated choice for the contemporary urban planner.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-10 justify-end">
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Editorial</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Clean</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Monochrome</span
+                >
+              </div>
+              <a
+                href="desain4.html"
+                class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors"
+                >View Live Demo</a
+              >
+            </div>
+          </div>
+
+          <!-- Template 5: Romantic Pastel -->
+          <div class="group grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl hover-lift">
+              <div
+                class="absolute inset-0 bg-pink-100/20 group-hover:bg-transparent transition duration-500 z-10"
+              ></div>
+              <img
+                src="./images/web5-half.png"
+                alt="Romantic Pastel Preview"
+                class="w-full h-auto object-cover transform group-hover:scale-105 transition duration-1000"
+              />
+            </div>
+            <div>
+              <span class="text-brand-gold font-serif italic text-2xl mb-2 block">Version 5</span>
+              <h3 class="text-4xl font-display text-brand-black mb-6">Blush Romantic Pastel</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed font-light">
+                Soft, dreamy, and feminine. Blush pinks, warm gentle gradients, and floral
+                inspirations create a fairytale atmosphere for romantic events.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-10">
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Blush</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Feminine</span
+                >
+                <span
+                  class="px-4 py-1 bg-gray-100 text-xs uppercase tracking-widest text-gray-500 rounded-full"
+                  >Soft</span
+                >
+              </div>
+              <a
+                href="desain5.html"
+                class="inline-block px-10 py-3 bg-brand-black text-white uppercase tracking-widest text-xs font-bold hover:bg-brand-gold transition-colors"
+                >View Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 4. VISUAL PREVIEW SECTION -->
     <section class="py-32 bg-brand-gray">
-        <div class="max-w-7xl mx-auto px-6 text-center">
-             <div class="mb-16">
-                <h2 class="text-4xl md:text-5xl font-display text-brand-black mb-6">Experience the Beauty in Every Detail</h2>
-                <p class="text-gray-500 font-light">Complete page sections designed for conversion.</p>
-            </div>
-
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
-                    <img src="https://images.unsplash.com/photo-1510076857177-7470076d4098?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest">Hero Sections</div>
-                </div>
-                 <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
-                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest">Portfolios</div>
-                </div>
-                 <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
-                    <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest">Packages</div>
-                </div>
-                 <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
-                    <div class="bg-brand-black h-full w-full flex items-center justify-center text-brand-gold text-4xl">Mobile</div>
-                     <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest">Responsive</div>
-                </div>
-            </div>
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <div class="mb-16">
+          <h2 class="text-4xl md:text-5xl font-display text-brand-black mb-6">
+            Experience the Beauty in Every Detail
+          </h2>
+          <p class="text-gray-500 font-light">Complete page sections designed for conversion.</p>
         </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
+            <img
+              src="https://images.unsplash.com/photo-1510076857177-7470076d4098?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest"
+            >
+              Hero Sections
+            </div>
+          </div>
+          <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
+            <img
+              src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest"
+            >
+              Portfolios
+            </div>
+          </div>
+          <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
+            <img
+              src="https://images.unsplash.com/photo-1529636798458-92182e662485?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest"
+            >
+              Packages
+            </div>
+          </div>
+          <div class="h-64 bg-gray-200 rounded-lg overflow-hidden relative group">
+            <img
+              src="https://images.unsplash.com/photo-1617522160522-32c27dd9d730?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs uppercase tracking-widest"
+            >
+              Responsive
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 5. WHY THIS COLLECTION -->
     <section class="py-24 bg-white">
-        <div class="max-w-6xl mx-auto px-6">
-            <h2 class="text-3xl font-display text-brand-black mb-12 text-center">Why Wedding Professionals Love This Collection</h2>
-            <div class="grid md:grid-cols-3 gap-8 text-center">
-                <div class="p-6">
-                    <h3 class="font-serif text-xl mb-3 text-brand-black">Ready to Use</h3>
-                    <p class="text-sm text-gray-500">Just drop in your content. The structure is built for the industry needs.</p>
-                </div>
-                <div class="p-6">
-                     <h3 class="font-serif text-xl mb-3 text-brand-black">High Customizability</h3>
-                    <p class="text-sm text-gray-500">Built with standard Tailwind CSS. Change colors and fonts in minutes.</p>
-                </div>
-                <div class="p-6">
-                     <h3 class="font-serif text-xl mb-3 text-brand-black">Client Magnet</h3>
-                    <p class="text-sm text-gray-500">Designed to impress discerning couples looking for premium services.</p>
-                </div>
-            </div>
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-display text-brand-black mb-12 text-center">
+          Why Wedding Professionals Love This Collection
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8 text-center">
+          <div class="p-6">
+            <h3 class="font-serif text-xl mb-3 text-brand-black">Ready to Use</h3>
+            <p class="text-sm text-gray-500">
+              Just drop in your content. The structure is built for the industry needs.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl mb-3 text-brand-black">High Customizability</h3>
+            <p class="text-sm text-gray-500">
+              Built with standard Tailwind CSS. Change colors and fonts in minutes.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl mb-3 text-brand-black">Client Magnet</h3>
+            <p class="text-sm text-gray-500">
+              Designed to impress discerning couples looking for premium services.
+            </p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- 6. DESIGN COMPARISON TABLE -->
     <section class="py-24 bg-brand-gray">
-        <div class="max-w-5xl mx-auto px-6">
-            <div class="text-center mb-16">
-                 <h2 class="text-3xl md:text-4xl font-display text-brand-black mb-6">Compare the Styles</h2>
-            </div>
-
-            <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
-                <div class="overflow-x-auto">
-                    <table class="w-full text-left text-sm text-gray-600">
-                        <thead class="bg-gray-50 text-xs uppercase text-gray-500 font-bold tracking-wider">
-                            <tr>
-                                <th class="px-6 py-4">Feature</th>
-                                <th class="px-6 py-4">Classic</th>
-                                <th class="px-6 py-4">Luxury</th>
-                                <th class="px-6 py-4">Rustic</th>
-                                <th class="px-6 py-4">Minimal</th>
-                                <th class="px-6 py-4">Pastel</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100">
-                            <tr class="hover:bg-gray-50 transition">
-                                <td class="px-6 py-4 font-medium text-brand-black">Primary Color</td>
-                                <td class="px-6 py-4">Ivory</td>
-                                <td class="px-6 py-4">Black</td>
-                                <td class="px-6 py-4">Sage</td>
-                                <td class="px-6 py-4">White</td>
-                                <td class="px-6 py-4">Blush</td>
-                            </tr>
-                             <tr class="hover:bg-gray-50 transition">
-                                <td class="px-6 py-4 font-medium text-brand-black">Mood</td>
-                                <td class="px-6 py-4">Timeless</td>
-                                <td class="px-6 py-4">Dramatic</td>
-                                <td class="px-6 py-4">Organic</td>
-                                <td class="px-6 py-4">Editorial</td>
-                                <td class="px-6 py-4">Romantic</td>
-                            </tr>
-                            <tr class="hover:bg-gray-50 transition">
-                                <td class="px-6 py-4 font-medium text-brand-black">Typography</td>
-                                <td class="px-6 py-4">Serif/Sans</td>
-                                <td class="px-6 py-4">Cinzel/Gold</td>
-                                <td class="px-6 py-4">Lora/Soft</td>
-                                <td class="px-6 py-4">Bold/Clean</td>
-                                <td class="px-6 py-4">Script/Soft</td>
-                            </tr>
-                            <tr class="hover:bg-gray-50 transition">
-                                <td class="px-6 py-4 font-medium text-brand-black">Sections Included</td>
-                                <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
-                                <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
-                                <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
-                                <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
-                                <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-display text-brand-black mb-6">
+            Compare the Styles
+          </h2>
         </div>
+
+        <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm text-gray-600">
+              <thead class="bg-gray-50 text-xs uppercase text-gray-500 font-bold tracking-wider">
+                <tr>
+                  <th class="px-6 py-4">Feature</th>
+                  <th class="px-6 py-4">Classic</th>
+                  <th class="px-6 py-4">Luxury</th>
+                  <th class="px-6 py-4">Rustic</th>
+                  <th class="px-6 py-4">Minimal</th>
+                  <th class="px-6 py-4">Pastel</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100">
+                <tr class="hover:bg-gray-50 transition">
+                  <td class="px-6 py-4 font-medium text-brand-black">Primary Color</td>
+                  <td class="px-6 py-4">Ivory</td>
+                  <td class="px-6 py-4">Black</td>
+                  <td class="px-6 py-4">Sage</td>
+                  <td class="px-6 py-4">White</td>
+                  <td class="px-6 py-4">Blush</td>
+                </tr>
+                <tr class="hover:bg-gray-50 transition">
+                  <td class="px-6 py-4 font-medium text-brand-black">Mood</td>
+                  <td class="px-6 py-4">Timeless</td>
+                  <td class="px-6 py-4">Dramatic</td>
+                  <td class="px-6 py-4">Organic</td>
+                  <td class="px-6 py-4">Editorial</td>
+                  <td class="px-6 py-4">Romantic</td>
+                </tr>
+                <tr class="hover:bg-gray-50 transition">
+                  <td class="px-6 py-4 font-medium text-brand-black">Typography</td>
+                  <td class="px-6 py-4">Serif/Sans</td>
+                  <td class="px-6 py-4">Cinzel/Gold</td>
+                  <td class="px-6 py-4">Lora/Soft</td>
+                  <td class="px-6 py-4">Bold/Clean</td>
+                  <td class="px-6 py-4">Script/Soft</td>
+                </tr>
+                <tr class="hover:bg-gray-50 transition">
+                  <td class="px-6 py-4 font-medium text-brand-black">Sections Included</td>
+                  <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
+                  <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
+                  <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
+                  <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
+                  <td class="px-6 py-4 text-green-600 font-bold">All 12</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 7. TESTIMONIALS -->
     <section class="py-24 bg-white">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-             <div class="text-4xl text-brand-gold mb-8">★★★★★</div>
-            <p class="text-2xl md:text-3xl font-display text-brand-black mb-8 italic">
-                "This collection helped us present our wedding brand more professionally and beautifully. We booked 3 new clients in the first week of launching."
-            </p>
-            <p class="text-sm font-bold uppercase tracking-widest text-gray-400">Jessica S., Event Planner</p>
-        </div>
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <div class="text-4xl text-brand-gold mb-8">★★★★★</div>
+        <p class="text-2xl md:text-3xl font-display text-brand-black mb-8 italic">
+          "This collection helped us present our wedding brand more professionally and beautifully.
+          We booked 3 new clients in the first week of launching."
+        </p>
+        <p class="text-sm font-bold uppercase tracking-widest text-gray-400">
+          Jessica S., Event Planner
+        </p>
+      </div>
     </section>
 
     <!-- 8. FINAL CTA -->
     <section id="demos" class="relative py-40 flex items-center justify-center bg-black">
-        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1511285560982-1356c11d4606?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80')] bg-cover bg-center grayscale opacity-40"></div>
-        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black"></div>
+      <div
+        class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1617872051806-e9e08b70d3af?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-cover bg-center grayscale opacity-40"
+      ></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black"></div>
 
-        <div class="relative z-10 text-center px-6 max-w-4xl">
-            <h2 class="text-5xl md:text-7xl font-display text-white mb-6">Launch Your Wedding Brand</h2>
-            <p class="text-xl text-white/80 font-light mb-12">Select the style that defines your story today.</p>
+      <div class="relative z-10 text-center px-6 max-w-4xl">
+        <h2 class="text-5xl md:text-7xl font-display text-white mb-6">Launch Your Wedding Brand</h2>
+        <p class="text-xl text-white/80 font-light mb-12">
+          Select the style that defines your story today.
+        </p>
 
-            <div class="flex flex-wrap gap-4 justify-center">
-                <a href="desain1.html" class="px-6 py-3 bg-white text-black text-xs font-bold uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all">Preview Classic</a>
-                 <a href="desain2.html" class="px-6 py-3 bg-black border border-white text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all">Preview Luxury</a>
-                  <a href="desain3.html" class="px-6 py-3 bg-white text-black text-xs font-bold uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all">Preview Rustic</a>
-                   <a href="desain4.html" class="px-6 py-3 bg-black border border-white text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all">Preview Minimal</a>
-                    <a href="desain5.html" class="px-6 py-3 bg-white text-black text-xs font-bold uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all">Preview Pastel</a>
-            </div>
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a
+            href="desain1.html"
+            class="px-6 py-3 bg-white text-black text-xs font-bold uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all"
+            >Preview Classic</a
+          >
+          <a
+            href="desain2.html"
+            class="px-6 py-3 bg-black border border-white text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all"
+            >Preview Luxury</a
+          >
+          <a
+            href="desain3.html"
+            class="px-6 py-3 bg-white text-black text-xs font-bold uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all"
+            >Preview Rustic</a
+          >
+          <a
+            href="desain4.html"
+            class="px-6 py-3 bg-black border border-white text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all"
+            >Preview Minimal</a
+          >
+          <a
+            href="desain5.html"
+            class="px-6 py-3 bg-white text-black text-xs font-bold uppercase tracking-widest hover:bg-brand-gold hover:text-white transition-all"
+            >Preview Pastel</a
+          >
         </div>
+      </div>
     </section>
 
     <!-- 9. FOOTER -->
     <footer class="bg-brand-dark-gray text-white py-16 text-center">
-        <div class="max-w-6xl mx-auto px-6">
-            <h3 class="text-2xl font-display mb-4">Wedding Collection</h3>
-            <p class="text-gray-400 text-sm mb-8 max-w-md mx-auto">Premium HTML templates for wedding professionals.</p>
-            <div class="flex justify-center gap-6 text-xs text-gray-500 uppercase tracking-widest">
-                <a href="#" class="hover:text-white">Support</a>
-                <a href="#" class="hover:text-white">License</a>
-                <a href="#" class="hover:text-white">Contact</a>
-            </div>
-            <div class="mt-12 text-xs text-gray-600">
-                &copy; 2026 Wedding Collection. Made for Professionals.
-            </div>
+      <div class="max-w-6xl mx-auto px-6">
+        <h3 class="text-2xl font-display mb-4">Wedding Collection</h3>
+        <p class="text-gray-400 text-sm mb-8 max-w-md mx-auto">
+          Premium HTML templates for wedding professionals.
+        </p>
+        <div class="flex justify-center gap-6 text-xs text-gray-500 uppercase tracking-widest">
+          <a href="#" class="hover:text-white">Support</a>
+          <a href="#" class="hover:text-white">License</a>
+          <a href="#" class="hover:text-white">Contact</a>
         </div>
+        <div class="mt-12 text-xs text-gray-600">
+          &copy; 2026 Wedding Collection. Made for Professionals.
+        </div>
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
